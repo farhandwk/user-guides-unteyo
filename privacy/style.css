@@ -1,6 +1,6 @@
 /* General Body Styles */
 body {
-    font-family: sans-serif; /* Fallback font */
+    font-family: 'Helvetica'; /* Fallback font */
     margin: 0;
     background-color: #000000;
 }
@@ -8,14 +8,12 @@ body {
 /* Custom Font Definitions */
 @font-face {
     font-family: 'Helvetica';
-    src: url('/assets/Helvetica-CxK8lnpW.woff') format('woff'); /* Sesuaikan path jika perlu */
-    font-weight: normal;
+    src: url('../assets/Helvetica.woff');
 }
 
 @font-face {
     font-family: 'Helvetica Bold';
-    src: url('/assets/fonnts.com-Aeonik-Regular-BcUqW04i.ttf') format('truetype'); /* Sesuaikan path jika perlu */
-    font-weight: bold;
+    src: url('../assets/Helvetica-Bold.woff');
 }
 
 /* Main content container */
@@ -39,7 +37,7 @@ body {
 
 /* Main title styling */
 .main-title {
-    font-family: 'Helvetica Bold', sans-serif;
+    font-family: 'Helvetica Bold';
     font-size: 1.875rem; /* text-3xl */
     line-height: 2.25rem;
     margin-bottom: 1.5rem; /* mb-6 */
@@ -54,7 +52,7 @@ body {
 }
 
 .accordion-title {
-    font-family: 'Helvetica Bold', sans-serif;
+    font-family: 'Helvetica Bold';
     font-size: 1.25rem;
     width: 100%;
     text-align: left;
@@ -88,7 +86,7 @@ body {
 
 .home-button {
     display: inline-block; /* Agar padding dan style lain berfungsi baik */
-    font-family: 'Helvetica Bold', sans-serif;
+    font-family: 'Helvetica Bold'f;
     padding: 0.5rem 1rem; /* py-2 px-4 */
     background-color: white; /* bg-black */
     color: black; /* text-white */

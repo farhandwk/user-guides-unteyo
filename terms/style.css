@@ -1,0 +1,113 @@
+/* General Body Styles */
+body {
+    font-family: 'Helvetica';
+    margin: 0;
+    line-height: 1.6;
+    background-color: #000000;
+}
+
+/* Custom Font Definitions (sesuaikan path jika perlu) */
+@font-face {
+    font-family: 'Helvetica';
+    src: url('../assets/Helvetica.woff');
+}
+
+@font-face {
+    font-family: 'Helvetica Bold';
+    src: url('../assets//Helvetica-Bold.woff');
+}
+
+/* Main content container */
+.terms-container {
+    background-color: black;
+    color: white;
+    max-width: 48rem; /* max-w-3xl */
+    min-height: 100vh;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem 2rem; /* py-8 px-8 */
+}
+
+/* Media query for larger screens */
+@media (min-width: 1024px) {
+    .terms-container {
+        padding-left: 8rem;  /* lg:px-32 */
+        padding-right: 8rem; /* lg:px-32 */
+    }
+}
+
+/* Main title styling */
+.main-title {
+    font-family: 'Helvetica Bold';
+    font-size: 1.875rem; /* text-3xl */
+    line-height: 2.25rem;
+    margin-bottom: 1.5rem; /* mb-6 */
+    padding-bottom: 0.5rem; /* pb-2 */
+    border-bottom: 1px solid #e5e7eb; /* border-b */
+}
+
+/* Accordion Styles */
+.accordion-item {
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.accordion-title {
+    font-family: 'Helvetica Bold';
+    font-size: 1.25rem;
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 1rem 0;
+    cursor: pointer;
+}
+
+.accordion-content {
+    padding-bottom: 1rem;
+    color: white;
+}
+
+.accordion-content p,
+.accordion-content ul {
+    font-family: 'Helvetica';
+    margin: 0;
+}
+
+.accordion-content ul {
+    list-style-type: disc;
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+/* Spacing between list items */
+.accordion-content li + li {
+    margin-top: 0.5rem; /* space-y-2 */
+}
+
+/* Link styling */
+.email-link {
+    text-decoration: underline;
+    color: #2563eb; /* text-blue-600 */
+}
+
+/* "Back to Home" button styles */
+.home-link-container {
+    margin-top: 2rem; /* mt-8 */
+    text-align: center;
+}
+
+.home-button {
+    display: inline-block;
+    font-family: 'Helvetica Bold';
+    padding: 0.5rem 1rem; /* py-2 px-4 */
+    background-color: white; /* bg-black */
+    color: black; /* text-white */
+    border-radius: 0.375rem; /* rounded */
+    text-decoration: none;
+    transition: all 0.2s ease-in-out; /* transition-all duration-200 */
+}
+
+.home-button:hover {
+    background-color: #1f2937; /* hover:bg-gray-800 */
+}
